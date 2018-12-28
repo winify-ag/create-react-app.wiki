@@ -5,8 +5,8 @@ or to tweak some things.
 Bellow you find some steps to help you with this process.
 
 **Prerequisites**
-1. Access to [https://github.com/winify-ag](https://github.com/winify-ag)
-2. Access to [https://www.npmjs.com/org/winify](https://www.npmjs.com/org/winify)
+1. Access to [https://github.com/winify-ag/create-react-app](https://github.com/winify-ag/create-react-app)
+2. Access to [https://www.npmjs.com/org/winify/react-scripts](https://www.npmjs.com/org/winify/react-scripts)
 
 **Steps**
 1. Clone [https://github.com/winify-ag/create-react-app](https://github.com/winify-ag/create-react-app)  
