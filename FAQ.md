@@ -1,6 +1,4 @@
-Welcome to the create-react-app wiki!
-
-### How to update and publish react-scripts
+## 1. How to update and publish react-scripts
 
 Most of the times you just want to stay in sync with official [CRA](https://github.com/facebook/create-react-app) repo,
 or to tweak some things.  
