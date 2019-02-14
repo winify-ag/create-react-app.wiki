@@ -4,13 +4,13 @@ Bellow you find some steps to help you with this process.
 
 **Prerequisites**
 1. Access to [https://github.com/winify-ag/create-react-app](https://github.com/winify-ag/create-react-app)
-2. Access to [https://www.npmjs.com/org/winify/react-scripts](https://www.npmjs.com/org/winify/react-scripts)
-
-**Steps**
+1. Access to [https://www.npmjs.com/org/winify/react-scripts](https://www.npmjs.com/org/winify/react-scripts)
 1. Clone [https://github.com/winify-ag/create-react-app](https://github.com/winify-ag/create-react-app)  
 `git clone git@github.com:winify-ag/create-react-app.git`
 1. Add official repo as upstream  
 `git remote add upstream git@github.com:facebook/create-react-app.git`
+
+**Steps**
 1. [Optional] Make desired changes and commit them
 1. Apply updates from official repo  
    - `git fetch upstream master`
